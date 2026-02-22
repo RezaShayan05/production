@@ -11,3 +11,5 @@
 uv.lock
 production-env
 .venv
+02_activities/assignments/best_model.pkl
+05_src/data/
